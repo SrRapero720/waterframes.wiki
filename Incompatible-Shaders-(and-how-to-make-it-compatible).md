@@ -3,7 +3,7 @@ All shaders in this section have a tweak configuration to be fixed, still look n
 If you found any "can be" compatible shader tell me on my [Discord](https://discord.com/invite/cuYAzzZ)
 
 ## *[BSL Shaders](https://www.curseforge.com/minecraft/customization/bsl-shaders) (most compatible)*
-BSL is my prefer shaderpack (with proyectLUMA) to test waterframes functionality <br>
+One of my prefer shaderpacks to test with waterframes and use on my game<br>
 You can keep default config and looks great. of course pictures can look much better with this changes
 
   - Enter into ShaderPack Settings -> Color -> Blocklight color
@@ -13,6 +13,28 @@ You can keep default config and looks great. of course pictures can look much be
 ### *Screenshot*
 ![bsl-solve](https://user-images.githubusercontent.com/29090346/236629270-1e7968b1-2957-42e9-bddb-3cf3ad6a7260.jpg)
 ---
+## *[MakeUp-Ultrafast](https://www.curseforge.com/minecraft/customization/makeup-ultra-fast-shader) (most compatible)*
+Another of my prefer shaderpacks<br>
+Keeping default config make frames warm tinted and is simple to solve
+
+  - Enter into ShaderPack Settings
+  - Disable Bloom
+  - Enter into AdvanceOptions
+  - Set Blocklight Temp to White light
+
+### *Screenshot*
+![makeupultrafast-solve](https://user-images.githubusercontent.com/29090346/236630239-ee741ea5-ce54-47c3-b1a6-9129766ef920.jpg)
+---
+## *[projectLUMA](https://www.curseforge.com/minecraft/customization/makeup-ultra-fast-shader) (most compatible)*
+Another of my prefer shaderpacks, (cool, fast and fancy)<br>
+Like [Makeup-Ultrafast](#makeup-ultrafast-most-compatible) Keeping default config make frames warm tinted and is simple to solve
+
+  - Enter into ShaderPack Settings -> Enviroment
+  - Set torchlight temperature to 0
+
+### *Screenshot*
+![projectluma-solve](https://user-images.githubusercontent.com/29090346/236630870-1ee06996-1136-4c83-8477-e71f2d2ad34c.jpg)
+
 
 # CANNOT BE COMPATIBLE
 No exists any change to be compatible WATERFrAMES with this shaderpacks <br>
