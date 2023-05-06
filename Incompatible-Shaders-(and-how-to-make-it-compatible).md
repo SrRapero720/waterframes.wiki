@@ -28,3 +28,8 @@ Of course if you want to use this shader with waterframes (you can) you have 2 o
 ### *Screenshot*
 ![complementary-unsolve](https://user-images.githubusercontent.com/29090346/236628824-23fee0f3-a96f-4d7d-9fd0-a21666ee1a94.jpg)
 ---
+## [*Complementary Reimagined*](https://www.curseforge.com/minecraft/customization/complementary-reimagined)
+This shaderpack is completly incompatible. <br>
+Only exists 1 option to use this shaderpack:
+- Reduce brightness on frames (also reduces brightness for all without the shaderpack or using other different)
+---
