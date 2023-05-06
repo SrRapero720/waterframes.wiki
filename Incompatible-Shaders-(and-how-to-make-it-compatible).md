@@ -25,7 +25,7 @@ Keeping default config make frames warm tinted and is simple to solve
 ### *Screenshot*
 ![makeupultrafast-solve](https://user-images.githubusercontent.com/29090346/236630239-ee741ea5-ce54-47c3-b1a6-9129766ef920.jpg)
 ---
-## *[projectLUMA](https://www.curseforge.com/minecraft/customization/makeup-ultra-fast-shader) (most compatible)*
+## *[projectLUMA](https://www.curseforge.com/minecraft/customization/projectluma) (most compatible)*
 Another of my prefer shaderpacks, (cool, fast and fancy)<br>
 Like [Makeup-Ultrafast](#makeup-ultrafast-most-compatible) Keeping default config make frames warm tinted and is simple to solve
 
@@ -34,10 +34,31 @@ Like [Makeup-Ultrafast](#makeup-ultrafast-most-compatible) Keeping default confi
 
 ### *Screenshot*
 ![projectluma-solve](https://user-images.githubusercontent.com/29090346/236630870-1ee06996-1136-4c83-8477-e71f2d2ad34c.jpg)
+---
+## *[Chocapic13' Shaders](https://www.curseforge.com/minecraft/customization/chocapic13-shaders)*
+The only thing i hate about this shaderpack... is the 4 versions just to separate shaderpack profiles<br>
+but still keeps the same lighting configuration in all profiles<br>
+Keeping default config make frames warm tinted and is simple to solve
+
+  - Enter into ShaderPack Settings -> Lighting -> Torch
+  - Set `TORCH_R` `TORCH_G` `TORCH_B` to max value
+  - Set `TORCH_AMOUNT` to 0.75
+
+### *Screenshot*
+![chocapic-solve](https://user-images.githubusercontent.com/29090346/236632072-debf1d25-0c57-4870-9fe8-64bb8d300dc8.jpg)
+---
+## *[Sildur's Vibrant shaders](https://www.curseforge.com/minecraft/customization/sildurs-vibrant-shaders)*
+Keeping default config make frames warm tinted and is simple to solve
+  - Enter into ShaderPack Settings -> Emissive Light
+  - Set `red` `green` `blue` to 1.0
+
+### *Screenshot*
+![sildur-solve](https://user-images.githubusercontent.com/29090346/236632540-64a609ea-3287-4886-afd8-c73123a23282.jpg)
+
 
 
 # CANNOT BE COMPATIBLE
-No exists any change to be compatible WATERFrAMES with this shaderpacks <br>
+No exists any change to be compatible WATERFrAMES with shaderpacks listed here<br>
 tweak configuration to make pictures looks good breaks other visual aspects of the shaderpack or aren't recomendable<br>
 You have to talk with the shaderpack creator to fix it (i can't do nothing on my side) <br>
 
