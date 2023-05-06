@@ -10,7 +10,7 @@ You can keep default config and looks great. of course pictures can look much be
   - Put all RGB values to max (255)
   - Intensity to 0.5
 
-**Screenshot**
+### *Screenshot*
 ![bsl-solve](https://user-images.githubusercontent.com/29090346/236629270-1e7968b1-2957-42e9-bddb-3cf3ad6a7260.jpg)
 ---
 
@@ -25,7 +25,7 @@ Of course if you want to use this shader with waterframes (you can) you have 2 o
 - Reduce brightness on frames (also reduces brightness for all without the shaderpack or using other different)
 - Reduce blocklight intensity to 0.10 (also reduces light of all blocks like glowstone)
 
-**Screenshot**
+### *Screenshot*
 ![complementary-unsolve](https://user-images.githubusercontent.com/29090346/236628824-23fee0f3-a96f-4d7d-9fd0-a21666ee1a94.jpg)
 ---
 ## [*Complementary Reimagined*](https://www.curseforge.com/minecraft/customization/complementary-reimagined)
