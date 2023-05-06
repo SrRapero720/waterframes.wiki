@@ -1,0 +1,30 @@
+# CAN BE COMPATIBLE
+All shaders in this section have a tweak configuration to be fixed, still look nicely and show your god-bless pictures <br>
+If you found any "can be" compatible shader tell me on my [Discord](https://discord.com/invite/cuYAzzZ)
+
+## *[BSL Shaders](https://www.curseforge.com/minecraft/customization/bsl-shaders) (most compatible)*
+BSL is my prefer shaderpack (with proyectLUMA) to test waterframes functionality <br>
+You can keep default config and looks great. of course pictures can look much better with this changes
+
+  - Enter into ShaderPack Settings -> Color -> Blocklight color
+  - Put all RGB values to max (255)
+  - Intensity to 0.5
+
+### *Screenshot*
+![bsl-solve](https://user-images.githubusercontent.com/29090346/236629270-1e7968b1-2957-42e9-bddb-3cf3ad6a7260.jpg)
+---
+
+# CANNOT BE COMPATIBLE
+No exists any change to be compatible WATERFrAMES with this shaderpacks <br>
+tweak configuration to make pictures looks good breaks other visual aspects of the shaderpack or aren't recomendable<br>
+You have to talk with the shaderpack creator to fix it (i can't do nothing on my side) <br>
+
+## [*Complementary*](https://www.curseforge.com/minecraft/customization/complementary-shaders)
+This shaderpack is completly incompatible (compatibility mode do nothing). <br>
+Of course if you want to use this shader with waterframes (you can) you have 2 options:
+- Reduce brightness on frames (also reduces brightness for all without the shaderpack or using other different)
+- Reduce blocklight intensity to 0.10 (also reduces light of all blocks like glowstone)
+
+### *Screenshot*
+![complementary-unsolve](https://user-images.githubusercontent.com/29090346/236628824-23fee0f3-a96f-4d7d-9fd0-a21666ee1a94.jpg)
+---
