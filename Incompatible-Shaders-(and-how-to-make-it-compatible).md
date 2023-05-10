@@ -54,8 +54,30 @@ Keeping default config make frames warm tinted and is simple to solve
 
 ### *Screenshot*
 ![sildur-solve](https://user-images.githubusercontent.com/29090346/236632540-64a609ea-3287-4886-afd8-c73123a23282.jpg)
+---
+## *[Chocapic13' Shaders](https://www.curseforge.com/minecraft/customization/chocapic13-shaders)*
+The only thing i hate about this shaderpack... is the 4 versions just to separate shaderpack profiles<br>
+but still keeps the same lighting configuration in all profiles<br>
+Keeping default config make frames warm tinted and is simple to solve
 
+  - Enter into ShaderPack Settings -> Lighting -> Torch
+  - Set `TORCH_R` `TORCH_G` `TORCH_B` to max value
+  - Set `TORCH_AMOUNT` to 0.75
 
+### *Screenshot*
+![chocapic-solve](https://user-images.githubusercontent.com/29090346/236632072-debf1d25-0c57-4870-9fe8-64bb8d300dc8.jpg)
+---
+## [*Complementary Reimagined*](https://www.curseforge.com/minecraft/customization/complementary-reimagined)
+This shaderpack have bocklight properties and isn't customizable
+so you can't modify blocklight intensity to enhance frames, but can be still half-solved
+
+  - Enter into ShaderpackSettings
+  - Change RP Support to another option EXCEPT Integrated PBR+
+  - (Optional) Enter into Lighting
+  - (Optional) Change Blocklight Color to Natural
+
+### *Screenshot*
+![complementary-solver](https://github.com/SrRapero720/waterframes/assets/29090346/cd52e61c-ac97-4a57-8aa4-1c8aac76906c)
 
 # CANNOT BE COMPATIBLE
 No exists any change to be compatible WATERFrAMES with shaderpacks listed here<br>
@@ -70,9 +92,4 @@ Of course if you want to use this shader with waterframes (you can) you have 2 o
 
 ### *Screenshot*
 ![complementary-unsolve](https://user-images.githubusercontent.com/29090346/236628824-23fee0f3-a96f-4d7d-9fd0-a21666ee1a94.jpg)
----
-## [*Complementary Reimagined*](https://www.curseforge.com/minecraft/customization/complementary-reimagined)
-This shaderpack is completly incompatible. <br>
-Only exists 1 option to use this shaderpack:
-- Reduce brightness on frames (also reduces brightness for all without the shaderpack or using other different)
 ---
