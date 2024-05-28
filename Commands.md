@@ -21,4 +21,4 @@ Permissions are restricted for server administrators and the owner of the mod
 ### `/waterframes whitelist <option>` - Note: needs client leave and rejoin server
 - `add <host>`: Adds a new authorized URL, only add hosts like "youtube.com" or "tenor.co", not the whole URL.
 - `remove <host>`: Removes an already whitelisted URL (if exists)
-- `toggle`: [DEPRECATED ]Disables URL whitelist - this will be replaced with a gamerule in a future
+- `toggle`: [DEPRECATED] Disables URL whitelist - this will be replaced with a gamerule in a future
