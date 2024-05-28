@@ -13,6 +13,3 @@ Currently the WF API is a little bit lack of features and capabilities to custom
 - ¿Can backport to 1.16.5?: No, is not possible, even if was its super hard and minimum you need to pay $250 to at least consider to a giant backport
 - ¿Can backport to FABRIC 1.19.4?: No, Fabric port is a side project, which doesn't receive much maintaining as Forge versions. So backports on Fabric are directly rejected
 - When I put a video, appears a image saying "Failed to load VLC": If you're using linux, install VLC via APT-GET (avoid pakman or flatpak), other OS please [open a issue](https://github.com/SrRapero720/watermedia)
-
-
-Some shaders aren't compatibles. [check the list](https://github.com/SrRapero720/waterframes/wiki/Incompatible-Shaders-(and-how-to-make-it-compatible)) to make it compatible with all WATERFrAMES FEATURES
