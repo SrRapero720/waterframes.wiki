@@ -2,7 +2,7 @@
 `/waterframes` is a command designed to provide to server-admins tools to audit, edit and debug displays.
 Permissions are restricted for server administrators and the owner of the mod
 
-# COMMANDS
+# Commands
 ### `/waterframes edit <option>`
 - `rotation <value>`: modifies the rotation of the picture (limited by the display capability) || ``min: 0.0° - max: 360.0°``
 - `alpha <value>`: modifies the alpha (transparencyn't) of the picture || ``min: 0 - max: 255``
