@@ -1,8 +1,12 @@
 # Introducction
 `/waterframes` is a command designed to provide to server-admins tools to audit, edit and debug displays.
-Permissions are restricted for server administrators and the owner of the mod
+Permissions are restricted for server administrators and the owner of the mod.
 
-# Commands
+### UPDATE 2.1.0
+This version makes `/waterframes` a dual command, now also has options for client-side such as `/waterframes reload_all`
+client-side commands only works for who runs it, and all players has permissions to use them
+
+# Server-Side Commands
 ### `/waterframes edit <option>`
 - `rotation <value>`: modifies the rotation of the picture (limited by the display capability) || ``min: 0.0° - max: 360.0°``
 - `alpha <value>`: modifies the alpha (transparencyn't) of the picture || ``min: 0 - max: 255``
@@ -12,7 +16,8 @@ Permissions are restricted for server administrators and the owner of the mod
 - `position <V> <H>`: modifies the image position (limited by the display capabilities) || ``V: TOP, CENTER, BOTTOM`` - ``H: LEFT, CENTER, RIGHT``
 
 ### `/waterframes audit <option>`
-- `author`: Gives you the author of WHO put the URL (SERVER if was unknown or set by server console)
+- `author <x> <y> <z>`: Provides the author of WHO put the URL on the specific display (if was unknown or set by server console)
+- `in_range <range>`: Provides a list of all display block entities detailing block position and author of the URL, range is in chunks, not in blocks (1 range = 1 chunk, 2 range = 5 chunks)
 
 ### `/waterframes give [player]`
 - Gives to you a KIT of displays
@@ -22,3 +27,7 @@ Permissions are restricted for server administrators and the owner of the mod
 - `add <host>`: Adds a new authorized URL, only add hosts like "youtube.com" or "tenor.co", not the whole URL.
 - `remove <host>`: Removes an already whitelisted URL (if exists)
 - `toggle`: [DEPRECATED] Disables URL whitelist - this will be replaced with a gamerule in a future
+
+# Cient-Side commands
+### `/waterframes reload_all`
+- Reloads all active displays (active displays are considered every single display block entity)
