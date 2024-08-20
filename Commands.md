@@ -14,6 +14,7 @@ client-side commands only works for who runs it, and all players has permissions
 - `render_distance <value>`: modifies the max rendering distance || ``min: 0 - max: 128``
 - `projection_distance <value>`: modifies the projection distance (limited by the display capability or projectors only) || ``min: 4.0 - max: 64.0``
 - `position <V> <H>`: modifies the image position (limited by the display capabilities) || ``V: TOP, CENTER, BOTTOM`` - ``H: LEFT, CENTER, RIGHT``
+- `url <value>`: modifies the display URL, using this command in game will still blame you as the author of the URL, console usage will blame the server 
 
 ### `/waterframes audit <option>`
 - `author <x> <y> <z>`: Provides the author of WHO put the URL on the specific display (if was unknown or set by server console)
