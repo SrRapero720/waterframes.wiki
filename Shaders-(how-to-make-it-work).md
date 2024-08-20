@@ -2,6 +2,10 @@
 All shaders in this section have a tweak configuration to be fixed, still look nicely and show your god-bless pictures <br>
 If you found any "can be" compatible shader tell me on my [Discord](https://discord.com/invite/cuYAzzZ)
 
+> [!WARNING]
+> 2.1.0 REWRITES THE RENDERER, MAKING THIS SECTION OUTDATED, <br>
+> PLEASE REPORT ANY NEW SHADER ISSUE ON [DISCORD](https://discord.com/invite/cuYAzzZ)
+
 ## *[BSL Shaders](https://www.curseforge.com/minecraft/customization/bsl-shaders) (most compatible)*
 One of my prefer shaderpacks to test with waterframes and use on my game<br>
 You can keep default config and looks great. of course pictures can look much better with this changes
