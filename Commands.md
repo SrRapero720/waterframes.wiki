@@ -2,8 +2,8 @@
 `/waterframes` is a command designed to provide to server-admins tools to audit, edit and debug displays.
 Permissions are restricted for server administrators and the owner of the mod.
 
-### UPDATE 2.1.0
-This version makes `/waterframes` a dual command, now also has options for client-side such as `/waterframes reload_all`
+> [!IMPORTANT]
+> Since UPDATE 2.1.0, `/waterframes` becomes a dual command, now also has options for client-side such as `/waterframes reload_all`
 client-side commands only works for who runs it, and all players has permissions to use them
 
 # Server-Side Commands
@@ -30,6 +30,7 @@ client-side commands only works for who runs it, and all players has permissions
 - `toggle`: [DEPRECATED] Disables URL whitelist - this will be replaced with a gamerule in a future
 
 # Cient-Side commands
-**IMPORTANT**: Fabric version renamed the base command ``/waterframesclient``
+> [!NOTE]
+> Fabric version renamed the base command to ``/waterframesclient``
 ### `/waterframes reload_all`
 - Reloads all active displays (active displays are considered every single display block entity)
