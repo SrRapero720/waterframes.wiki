@@ -30,5 +30,6 @@ client-side commands only works for who runs it, and all players has permissions
 - `toggle`: [DEPRECATED] Disables URL whitelist - this will be replaced with a gamerule in a future
 
 # Cient-Side commands
+**IMPORTANT**: Fabric version renamed the base command ``/waterframesclient``
 ### `/waterframes reload_all`
 - Reloads all active displays (active displays are considered every single display block entity)
