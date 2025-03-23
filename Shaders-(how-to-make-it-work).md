@@ -4,7 +4,7 @@ If you found any "can be" compatible shader tell me on my [Discord](https://disc
 
 > [!WARNING]
 > 2.1.0 REWRITES THE RENDERER, MAKING THIS SECTION OUTDATED, <br>
-> PLEASE REPORT ANY NEW SHADER ISSUE ON [DISCORD](https://discord.com/invite/cuYAzzZ)
+> PLEASE REPORT ANY NEW SHADER ISSUE [HERE](https://github.com/SrRapero720/waterframes/issues)
 
 ## *[BSL Shaders](https://www.curseforge.com/minecraft/customization/bsl-shaders) (most compatible)*
 One of my prefer shaderpacks to test with waterframes and use on my game<br>
